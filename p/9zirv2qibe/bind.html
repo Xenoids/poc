@@ -1,0 +1,13 @@
+<meta name="robots" content="noindex, nofollow">
+<!doctype html><meta charset="utf-8"><title>message origin test</title>
+<p>Authorized security test. Opens one page and sends it a harmless status question by window message. Shows whether it answers.</p>
+<button id="b">Open and send</button><pre id="o"></pre>
+<script>
+var o=document.getElementById('o');function l(s){o.textContent+=s+"\n"}
+l('origin '+location.origin);
+addEventListener('message',function(e){l('REPLY from '+e.origin+' '+JSON.stringify(e.data))});
+document.getElementById('b').onclick=function(){
+ var w=window.open('https://sandbox.digitalwallet.earlywarning.com/web/bind-device?q7zk=1');
+ l('opened '+!!w);var n=0,t=setInterval(function(){n++;w.postMessage({action:'cDidCheck'},'*');
+ w.postMessage({action:'q7zk<u>x</u>'},'*');l('sent '+n+' closed='+w.closed);if(n>=4)clearInterval(t)},2500)};
+</script>
