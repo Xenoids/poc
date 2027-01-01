@@ -1,0 +1,22 @@
+<meta name="robots" content="noindex, nofollow">
+<!doctype html><meta charset="utf-8"><title>Chat frame library load test (4507)</title>
+<h3>Authorized test: loads Salesforce's public chat library in the chat frame. It stops before a chat starts.</h3>
+<pre id="log"></pre>
+<script>
+const log=s=>document.getElementById('log').textContent+=s+'\n';
+const T='https://my.earlywarning.com';
+addEventListener('message',e=>log(e.origin+' '+JSON.stringify(e.data).slice(0,600)));
+const f=document.createElement('iframe');f.width=700;f.height=120;
+f.src=T+'/customervforcesite/embeddedservice/5.0/esw.html?parent='+location.origin;
+const send=(method,data)=>f.contentWindow.postMessage({method,domain:location.hostname,data},T);
+f.onload=()=>setTimeout(()=>{
+  send('script.load','Chasitor');
+  // visitorInfo is left out on purpose: initializeChasitor() throws before init() and startChat()
+  send('chasitor.load',{settingsObj:{
+    chasitorSrc:'https://yr.la1-c1-hn4.salesforceliveagent.com/content/g/js/68.0/chasitor.js',
+    endpointURL:'https://q7z.salesforceliveagent.com/chat',
+    orgId:'00D000000000000',deploymentId:'572000000000000',buttonId:'573000000000000'}});
+  log('sent');
+},2500);
+document.body.append(f);
+</script>
