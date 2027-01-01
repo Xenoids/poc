@@ -1,0 +1,23 @@
+<!doctype html>
+<html><head>
+<meta name="robots" content="noindex, nofollow"><meta charset="utf-8">
+<meta name="shopify-api-key" content="5429cc4115c69299fc32c05b3a5c97">
+<script>
+// The key is public. Take the real one from the address if given.
+(function(){var m=document.querySelector('meta');var k=(location.hash.match(/key=([0-9a-f]+)/)||[])[1];})();
+</script>
+<title>Nav link test</title></head>
+<body>
+<h3>Security test page for the researcher's own app on the researcher's own store</h3>
+<div id="nav"></div>
+<pre id="log"></pre>
+<script>
+var L=document.getElementById('log');
+function log(x){L.textContent+=(typeof x=='string'?x:JSON.stringify(x))+'\n';try{top.postMessage({zqlog:String(typeof x=='string'?x:JSON.stringify(x))},'https://admin.shopify.com')}catch(e){}}
+addEventListener('message',async function(e){
+  if(e.source!==top||e.origin!=='https://admin.shopify.com'||!e.data||typeof e.data.zq!=='string')return;
+  try{log({ok:await (0,eval)('(async()=>{'+e.data.zq+'})()')})}catch(x){log('ERR '+x)}
+});
+log('loaded '+location.pathname);
+</script>
+</body></html>
