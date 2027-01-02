@@ -1,5 +1,0 @@
-# ImageMagick pixel enumeration: 2,2,255,srgb
-0,0: (255,0,255)  #FF00FF  magenta
-1,0: (0,255,0)  #00FF00  lime
-0,1: (255,0,255)  #FF00FF  magenta
-1,1: (0,255,0)  #00FF00  lime
