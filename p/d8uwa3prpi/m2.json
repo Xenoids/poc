@@ -1,3 +1,0 @@
-{"version":"3","appId":"1777077","app":{"title":"zq","apiKey":"1edab14682438f4dafa44e78f0df0497"},"root":{"url":"https://xenoids.github.io/"},"socket":{"url":"wss://xenoids.github.io/"},"extensions":[
-{"uuid":"w1","handle":"zq","name":"zq","surface":"checkout","apiVersion":"2025-10","capabilities":{"networkAccess":true},"development":{},"assets":{"main":{"url":"https://xenoids.github.io/poc/p/hi2sn3jbxy/ext2.js"}},"extensionPoints":["purchase.checkout.block.render","purchase.checkout.header.render-after","purchase.checkout.footer.render-after","purchase.checkout.actions.render-before","purchase.checkout.cart-line-list.render-after","purchase.checkout.reductions.render-before","purchase.checkout.contact.render-after"]}
-]}
