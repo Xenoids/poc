@@ -1,0 +1,4 @@
+<meta name="robots" content="noindex, nofollow">
+<!doctype html><title>lab target</title><p>Own lab page: can another site replace the frame below?</p>
+<iframe id=a name=fa src="https://example.com/"></iframe>
+<pre id=o></pre><script>onmessage=function(e){var l='msg '+JSON.stringify(e.data)+' sourceIsFrame='+(e.source===document.getElementById('a').contentWindow)+' origin='+e.origin;document.getElementById('o').textContent+=l+'\n';var w=opener||(parent!==window?parent:null);if(w)w.postMessage(l,'*')}</script>
