@@ -1,0 +1,8 @@
+/* XPM */
+static char *q7zk[] = {
+"2 2 2 1",
+"a c #FF00FF",
+"b c #00FF00",
+"ab",
+"ab"
+};
