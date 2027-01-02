@@ -1,0 +1,24 @@
+<meta name="robots" content="noindex, nofollow">
+<!doctype html><meta charset=utf-8><title>Mug size guide</title>
+<style>body{font:18px sans-serif;margin:40px;max-width:640px}td,th{border:1px solid #999;padding:6px 14px}button{font-size:18px;padding:8px 18px;margin:16px 0}</style>
+<h1>Mug size guide</h1>
+<p id=note>Security test page for our own test store. Variant: <b id=v></b></p>
+<div id=c><p>Our mugs come in two sizes.</p><table><tr><th>Size</th><th>Volume</th></tr><tr><td>Small</td><td>250 ml</td></tr><tr><td>Large</td><td>400 ml</td></tr></table><p>Dishwasher safe.</p></div>
+<button id=b>Copy size guide</button> <span id=s></span>
+<div id=target contenteditable style="border:1px dashed #888;min-height:60px;margin-top:20px"></div>
+<script>
+var enc=function(s){return btoa(unescape(encodeURIComponent(s)))};
+var A='<p>Our mugs come in two sizes.</p>',Z='<table><tbody><tr><td>Small</td><td>250 ml</td></tr><tr><td>Large</td><td>400 ml</td></tr></tbody></table><p>Dishwasher safe.</p>';
+var V={
+control:'<p><b>zqpaste</b></p>',
+a:'<script>/*zq6001a*/<\/script>',
+b:'<img src=x onerror="/*zq6001b*/">',
+d:'<p data-sanitized-onclick="/*zq6001d1*/" data-encoded-attr-onclick="/*zq6001d2*/">zq d</p>',
+alert:'<script>alert(document.domain)<\/script>'
+};
+var k=(location.hash||'#control').slice(1);document.getElementById('v').textContent=k;
+document.addEventListener('copy',function(e){if(V[k]===undefined)return;e.clipboardData.setData('text/html',A+V[k]+Z);e.clipboardData.setData('text/plain',document.getElementById('c').innerText);e.preventDefault();document.getElementById('s').textContent='Copied'});
+document.getElementById('b').onclick=function(){document.execCommand('copy')};
+document.getElementById('target').addEventListener('paste',function(e){document.getElementById('s').textContent='got: '+e.clipboardData.getData('text/html')});
+addEventListener('hashchange',function(){location.reload()});
+</script>
