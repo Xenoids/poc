@@ -1,7 +1,0 @@
-push graphic-context
-viewbox 0 0 200 200
-fill '#00ff00'
-rectangle 0,0 199,199
-fill '#ff00ff'
-rectangle 0,0 99,199
-pop graphic-context
