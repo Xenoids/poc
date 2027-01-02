@@ -1,0 +1,1 @@
+{"isOpen":true,"maxPlayers":4,"msPollingInterval":60000,"timeStarted":1798876000000,"game":{"name":"q7zk-attacker-json","media":{"images":[]},"platforms":[{"id":"psn","name":"q7zk-platform","icon":"PSFamilyMark-LogoV2","launchUrl":"https://example.com/q7zk"}]},"players":[{"isHost":true,"onlineId":"q7zk-player","platformId":"psn"}]}
