@@ -1,0 +1,10 @@
+<meta name="robots" content="noindex, nofollow">
+<!doctype html><meta charset=utf-8><title>Service worker check</title><pre id=o></pre>
+<script>
+const say = x => { o.textContent += x + '\n'; if (top !== self) top.postMessage({ swcheck: x }, '*'); };
+const n = navigator.serviceWorker;
+n.addEventListener('controllerchange', () => say('controllerchange ' + !!n.controller));
+n.register('sw2.html').catch(e => say('control (html as worker): ' + e));
+fetch('/poc/p/zifphzhbde/sw.js').then(r => say('worker file ' + r.status));
+n.register('/poc/p/zifphzhbde/sw.js').then(r => { const w = r.installing || r.waiting || r.active; say('registered ' + w.state); w.addEventListener('statechange', () => say('state ' + w.state)); }, e => say('ERR ' + e));
+</script>
